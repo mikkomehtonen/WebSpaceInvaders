@@ -1,0 +1,33 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #06070a;
+  overflow: hidden;
+}
+
+#game-wrapper {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #06070a;
+}
+
+#gameCanvas {
+  width: 900px;
+  height: 700px;
+  background: #06070a;
+  display: block;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.8);
+}
+
+@media (max-width: 940px), (max-height: 740px) {
+  #gameCanvas {
+    width: min(900px, 96vw);
+    height: min(700px, 96vh);
+  }
+}
